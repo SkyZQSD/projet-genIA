@@ -1,0 +1,8 @@
+# pour eval.py seul (recalculer les chiffres, sans GPU)
+pandas
+matplotlib
+# pour relancer les expériences (Colab GPU)
+torch
+transformers
+accelerate
+sentence-transformers
